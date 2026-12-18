@@ -2,9 +2,9 @@
 
 Biologist (PhD in Ecology and Evolution) studying **the causes and consequences of species diversity, from ponds to continents** · Tenured Assistant Professor at the Instituto de Biociências, Universidade Federal de Mato Grosso do Sul (UFMS), Campo Grande, Brazil · Head of the [Biodiversity Synthesis Lab](https://provetelab.org)
 
-[Lab website](https://provetelab.org) · [CV (PDF)](https://provetelab.org/assets/cv.pdf) · [Lattes](http://lattes.cnpq.br/9194853434437963) · [ORCID](https://orcid.org/0000-0002-0097-0651) · [Google Scholar](https://scholar.google.com.br/citations?user=qDwcLvIAAAAJ) · [ResearchGate](https://www.researchgate.net/profile/Diogo-Provete) · [Bluesky](https://bsky.app/profile/provete.bsky.social) · [YouTube](https://www.youtube.com/@DiogoBProvete)
+[Lab website](https://provetelab.org) · [CV (PDF)](https://provetelab.org/assets/cv.pdf) · [Lattes](http://lattes.cnpq.br/9194853434437963) · [ORCID](https://orcid.org/0000-0002-0097-0651) · [Google Scholar](https://scholar.google.com.br/citations?user=qDwcLvIAAAAJ) · [ResearchGate](https://www.researchgate.net/profile/Diogo-Provete) · [Bluesky](https://bsky.app/profile/provete.bsky.social) · [YouTube](https://www.youtube.com/@DiogoBProvete) · [Cross Validated](https://stats.stackexchange.com/users/103642/diogo-b-provete)
 
-[![GitHub followers](https://img.shields.io/github/followers/diogoprov?style=social)](https://github.com/diogoprov?tab=followers) [![Profile views](https://komarev.com/ghpvc/?username=diogoprov&color=blue&style=flat)](https://github.com/diogoprov)
+[![GitHub followers](https://img.shields.io/github/followers/diogoprov?style=social)](https://github.com/diogoprov?tab=followers) [![Cross Validated reputation](https://img.shields.io/stackexchange/stats/r/103642?label=Cross%20Validated&logo=stackexchange)](https://stats.stackexchange.com/users/103642/diogo-b-provete) [![Profile views](https://komarev.com/ghpvc/?username=diogoprov&color=blue&style=flat)](https://github.com/diogoprov)
 
 ---
 
@@ -69,13 +69,32 @@ Full list on the [lab website](https://provetelab.org/publications.html).
 ### GitHub stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=diogoprov&show_icons=true&hide_border=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=diogoprov&layout=compact&hide_border=true" alt="Top languages" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="profile-summary-card-output/github_dark/0-profile-details.svg" />
+    <img width="100%" src="profile-summary-card-output/github/0-profile-details.svg" alt="Profile details" />
+  </picture>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=diogoprov&hide_border=true" alt="GitHub streak" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="profile-summary-card-output/github_dark/3-stats.svg" />
+    <img width="49%" src="profile-summary-card-output/github/3-stats.svg" alt="Stats" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="profile-summary-card-output/github_dark/2-most-commit-language.svg" />
+    <img width="49%" src="profile-summary-card-output/github/2-most-commit-language.svg" alt="Most commit language" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="profile-summary-card-output/github_dark/1-repos-per-language.svg" />
+    <img width="49%" src="profile-summary-card-output/github/1-repos-per-language.svg" alt="Repos per language" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="profile-summary-card-output/github_dark/4-productive-time.svg" />
+    <img width="49%" src="profile-summary-card-output/github/4-productive-time.svg" alt="Productive time" />
+  </picture>
 </p>
+
+<sub>Cards regenerated daily by a GitHub Action (<a href="https://github.com/vn7n24fzkq/github-profile-summary-cards">github-profile-summary-cards</a>).</sub>
 
 ---
 
