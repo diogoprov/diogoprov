@@ -4,6 +4,8 @@ Biologist (PhD in Ecology and Evolution) studying **the causes and consequences 
 
 [Lab website](https://provetelab.org) · [CV (PDF)](https://provetelab.org/assets/cv.pdf) · [Lattes](http://lattes.cnpq.br/9194853434437963) · [ORCID](https://orcid.org/0000-0002-0097-0651) · [Google Scholar](https://scholar.google.com.br/citations?user=qDwcLvIAAAAJ) · [ResearchGate](https://www.researchgate.net/profile/Diogo-Provete) · [Bluesky](https://bsky.app/profile/provete.bsky.social) · [YouTube](https://www.youtube.com/@DiogoBProvete)
 
+[![GitHub followers](https://img.shields.io/github/followers/diogoprov?style=social)](https://github.com/diogoprov?tab=followers) [![Profile views](https://komarev.com/ghpvc/?username=diogoprov&color=blue&style=flat)](https://github.com/diogoprov)
+
 ---
 
 ### What I do
@@ -63,6 +65,17 @@ Full list on the [lab website](https://provetelab.org/publications.html).
 **Languages:** R · Julia · Python
 **Statistics:** GLMMs · multivariate methods · compositional data analysis · phylogenetic comparative methods
 **Publishing:** Quarto · R Markdown · Shiny · Git/GitHub · Zenodo
+
+### GitHub stats
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=diogoprov&show_icons=true&hide_border=true" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=diogoprov&layout=compact&hide_border=true" alt="Top languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=diogoprov&hide_border=true" alt="GitHub streak" />
+</p>
 
 ---
 
