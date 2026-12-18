@@ -1,0 +1,22 @@
+name: GitHub profile summary cards
+
+on:
+  schedule:
+    - cron: "17 3 * * *"   # once a day, 03:17 UTC
+  workflow_dispatch:
+
+jobs:
+  build:
+    name: Generate profile summary cards
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: vn7n24fzkq/github-profile-summary-cards@release
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        with:
+          USERNAME: ${{ github.repository_owner }}
+          BRANCH_NAME: main
+          TIME_ZONE: America/Campo_Grande
